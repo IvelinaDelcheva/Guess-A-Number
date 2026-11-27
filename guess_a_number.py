@@ -27,9 +27,9 @@ def check_user_num(user_n, computer_n):
     if user_n == computer_n:
         return 'You guessed it!'
     elif user_n < computer_n:
-        return 'Too low'
+        return 'Too low!'
     elif user_n > computer_n:
-        return 'Too high'
+        return 'Too high!'
 
 
 def play():
